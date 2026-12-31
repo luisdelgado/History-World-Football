@@ -81,3 +81,20 @@ img {
   max-height: 552px;
 }
 
+
+.past-years__selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  font-size: 1.5em;
+}
+
+.past-years__selector select {
+  padding: 8px;
+  border: 1px solid #7F5917;
+  border-radius: 4px;
+  background-color: white;
+  color: #7F5917;
+  font: inherit;
+}
