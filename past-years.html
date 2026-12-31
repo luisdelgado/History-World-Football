@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>2025</title>
+        <title>Past Years</title>
         <link rel="icon" type="image/x-icon" href="public/images/icon.png">
         <meta name="author" content="Luís Delgado">
         <meta name="description" content="Relevance in the history of world football provides a number on a card that suggests the importance of a player in the history of world football">
         <meta name="keywords" content="football, world, history, relevance">
         <html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://ogp.me/ns/fb#">
-        <meta property="og:title" content="2025">
+        <meta property="og:title" content="Past Years">
         <meta property="og:description" content="Relevance in the history of world football provides a number on a card that suggests the importance of a player in the history of world football">
         <meta property="og:image" content="https://luisdelgado.github.io/History-World-Football/public/images/logo.png" />
         <link rel="stylesheet" type="text/css" href="secondaryPages/secondary.css">
-        <meta property="og:url" content="https://luisdelgado.github.io/History-World-Football/2025.html">
+        <meta property="og:url" content="https://luisdelgado.github.io/History-World-Football/past-years.html">
         <meta property="og:type" content="website">
         <meta name="twitter:description" content="Relevance in the history of world football provides a number on a card that suggests the importance of a player in the history of world football" />
         <meta name="twitter:image:src" content="https://luisdelgado.github.io/History-World-Football/" />
@@ -34,13 +34,29 @@
             <div class="div__vertical-center a__fontsize">
                 <a class="a__display--inline a_color--white" href="index.html">Today</a>
                 <a class="a__display--inline a_color--white" href="algorithm.html">Algorithm</a>
-                <a class="a__display--inline a__background--white" href="2025.html">2025</a>
+                <a class="a__display--inline a__background--white" href="past-years.html">Past Years</a>
                 <a class="a__display--inline a_color--white" href="seeMore.html">See Also</a>
                 <a class="a__display--inline a_color--white" href="share.html">Share</a>
             </div>
         </div>
-        <div>
-            <img src="public/images/2025-summary.svg" alt="qrCode">
+        <div class="past-years__selector">
+            <label for="year-select">Year</label>
+            <select id="year-select">
+                <option value="2025">2025</option>
+                <option value="2026" selected>2026</option>
+            </select>
         </div>
+        <div>
+            <img id="year-summary" src="public/images/2026-summary.svg" alt="World football summary for 2026">
+        </div>
+        <script>
+            const yearSelect = document.getElementById('year-select');
+            const yearSummary = document.getElementById('year-summary');
+
+            yearSelect.addEventListener('change', function () {
+                yearSummary.src = `public/images/${yearSelect.value}-summary.svg`;
+                yearSummary.alt = `World football summary for ${yearSelect.value}`;
+            });
+        </script>
     </body>
 </html>
